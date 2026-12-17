@@ -1,0 +1,7 @@
+{
+  "dataset_url": "https://www.kaggle.com/datasets/corrieaar/apartment-rental-offers-in-germany",
+  "split_strategy": "stratified_random_split",
+  "n_train": 215008,
+  "n_test": 53753,
+  "best_model": "random_forest"
+}

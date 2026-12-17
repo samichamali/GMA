@@ -1,0 +1,33 @@
+dataset:
+  path: "data/raw/immo_data.csv"
+  url: "https://www.kaggle.com/datasets/corrieaar/apartment-rental-offers-in-germany"
+  encoding: "utf-8"
+
+columns:
+  target: "baseRent"
+  city: "regio1"
+  district: "regio1"
+  date: null
+  numeric_features:
+    - "serviceCharge"
+    - "livingSpace"
+    - "noRooms"
+    - "yearConstructed"
+    - "picturecount"
+    - "pricetrend"
+    - "telekomUploadSpeed"
+  categorical_features:
+    - "regio1"
+    - "heatingType"
+    - "newlyConst"
+    - "balcony"
+    - "telekomTvOffer"
+
+split:
+  test_size: 0.2
+  random_state: 42
+  use_time_split: false
+
+output:
+  metrics_dir: "data/processed"
+  figures_dir: "outputs/figures"

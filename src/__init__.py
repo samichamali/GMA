@@ -1,0 +1,1 @@
+"""Predictive analysis pipeline for German metropolitan housing and rental prices."""
